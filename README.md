@@ -43,3 +43,8 @@ push 到 `main` 分支后，`.github/workflows/deploy.yml` 会自动构建并发
 ├── data/                   # 静态数据
 └── .github/workflows/      # CI/CD
 ```
+
+## 内容维护
+
+- `data/personal.ts`：编辑 `NEWS`（按日期倒序）、`PUBLICATIONS`（按分类分组）和 `INTERNSHIPS`。
+- `sections/Hero.tsx`：编辑首页简介；实习职责变更时同步更新 `INTERNSHIPS`。

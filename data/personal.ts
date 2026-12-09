@@ -108,7 +108,7 @@ export const INTERNSHIPS = [
         role: 'Research Intern',
         program: 'Top Talent Program',
         color: '#FF7F27',
-        desc: 'Leading efforts on code and test-case generation for the MINIMAX M3-series Model. Focus on LLM for Code, RLHF/RLAIF for code tasks, large-scale data curation.',
+        desc: 'Leading efforts on code RL for the MINIMAX M4 Model — the longest and most compute-intensive RL training run I have participated in.',
     },
     {
         id: 'int-ant',
@@ -315,9 +315,21 @@ export const CONTACT = {
 //   type  小标签：'NEWS' | 'CONFERENCE' | 'JOURNAL' | 'VISITING' | 'AWARD'
 //   text  主要文本（支持 markdown 风格的简单 **bold** 加粗，组件里会渲染）
 //   link  (可选) 点击跳转的 URL
-// 想加新动态：在数组最前面 push 一条
+// 想加新动态：按日期倒序插入数组，最新动态放在最前面
 // ──────────────────────────────────────────────
 export const NEWS = [
+    {
+        date: '12/2026',
+        type: 'NEWS',
+        text: '**MINIMAX M4** has been released!',
+        link: 'https://www.minimax.io/blog/m4',
+    },
+    {
+        date: '10/2026',
+        type: 'NEWS',
+        text: '**MINIMAX M3.1 Flash** has been released!',
+        link: 'https://www.minimax.io/blog/minimax-m31f',
+    },
     {
         date: '06/2026',
         type: 'NEWS',
@@ -416,8 +428,8 @@ export const NEWS = [
 // ──────────────────────────────────────────────
 // 7. 论文 / PUBLICATIONS  (Publications 区显示)
 // ──────────────────────────────────────────────
-// 17 篇全部论文，按 3 类分组（Publications.tsx 会根据 category 字段分组渲染）：
-//   conference   - Conference Papers (9)
+// 19 篇全部论文，按 3 类分组（Publications.tsx 会根据 category 字段分组渲染）：
+//   conference   - Conference Papers (11)
 //   journal      - Journal Papers (4)
 //   collaborative - Collaborative Papers (4)
 //
@@ -452,7 +464,33 @@ export const PUBLICATIONS: Array<{
     link?: string;
     img?: string;
 }> = [
-    // ─────────── Conference Papers (9) ───────────
+    // ─────────── Conference Papers (11) ───────────
+    {
+        id: 18,
+        category: 'conference',
+        title: 'Free Is More: Empowering Software Agents via Issue-Free Trajectory Learning and Entropy-Aware RLVR Training',
+        venueShort: 'ASE 2026',
+        label: 'ASE 2026 · CCF-A',
+        year: '2026.10',
+        client: 'Xin-Cheng Wen, Binbin Chen, Haoxuan Lan, Hang Yu, Peng Di, Cuiyun Gao',
+        color: '#FF7F27',
+        desc: 'Issue-free trajectory learning and entropy-aware RLVR training for software engineering agents.',
+        tools: ['Software Agents', 'Trajectory Learning', 'RLVR'],
+        link: 'https://dl.acm.org/doi/pdf/10.1145/3832783.3834438',
+    },
+    {
+        id: 19,
+        category: 'conference',
+        title: 'Perception, Reasoning, and Action: A ReAct-Based Vulnerability Detection Framework with Repository-Level Reasoning',
+        venueShort: 'ASE 2026',
+        label: 'ASE 2026 · CCF-A',
+        year: '2026.10',
+        client: 'Xin-Cheng Wen, Hanyue Luo, Cuiyun Gao, Hao Zhu, Yang Xiao, Ge Li',
+        color: '#FF7F27',
+        desc: 'A ReAct-based framework combining perception, reasoning, and action for repository-level vulnerability detection.',
+        tools: ['ReAct', 'Repo-level', 'VulDet'],
+        link: 'https://dl.acm.org/doi/pdf/10.1145/3832783.3837547',
+    },
     {
         id: 1,
         category: 'conference',

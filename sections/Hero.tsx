@@ -213,8 +213,9 @@ const Hero: React.FC = () => {
                             <p>
                                 I am currently a research intern on the <strong className="text-black">post-training</strong>{' '}
                                 team at <strong className="text-black">MINIMAX</strong>, selected into the{' '}
-                                <strong className="text-black">Top Talent Program</strong>, where I lead efforts on code and
-                                test-case generation for the <strong className="text-black">MINIMAX M3-series Model</strong>.
+                                <strong className="text-black">Top Talent Program</strong>, where I lead efforts on{' '}
+                                <strong className="text-black">code RL</strong> for the <strong className="text-black">MINIMAX M4 Model</strong>.
+                                This is the longest and most compute-intensive RL training run I have participated in.
                             </p>
                             <p>
                                 I am on the <strong className="text-black">2027</strong> job market, actively seeking full-time
